@@ -1,6 +1,6 @@
 // Service worker Tes Gaya Pasangan — jaringan dulu, cache cadangan saat offline.
 // Naikkan CACHE setiap rilis.
-const CACHE = 'tes-gaya-pasangan-v2';
+const CACHE = 'tes-gaya-pasangan-v3';
 const CORE = ['./', './index.html', './manifest.webmanifest', './icon-192.png', './favicon-32.png'];
 
 self.addEventListener('install', e => {
